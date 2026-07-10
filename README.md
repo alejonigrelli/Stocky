@@ -1,4 +1,4 @@
-# 📦 Stocky - Sistema de Gestión de Inventario
+# 📦 Stockly - Sistema de Gestión de Inventario
 
 ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
@@ -6,7 +6,7 @@
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)
 
-**Stocky** es un sistema de control de inventario moderno, seguro y enfocado en la usabilidad. Diseñado con una interfaz premium (*glassmorphism*) que se adapta automáticamente a modo claro y oscuro, facilitando la gestión administrativa y operativa del stock.
+**Stockly** es un sistema de control de inventario moderno, seguro y enfocado en la usabilidad. Diseñado con una interfaz premium (*glassmorphism*) que se adapta automáticamente a modo claro y oscuro, facilitando la gestión administrativa y operativa del stock.
 
 ---
 
